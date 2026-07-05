@@ -186,6 +186,16 @@ My objective is to contribute to impactful projects, collaborate with talented t
 
 📅 Expected Graduation: **2027**
 
+## 🎓 Diploma
+
+**Electronics & Communication Engineering**
+
+🏫 Aditya Engineering College
+
+📍 Surampalem, Andhra Pradesh
+
+📅 Graduation year: **2021-2024**
+
 ---
 
 # 💬 Fun Fact
@@ -303,32 +313,6 @@ My objective is to contribute to impactful projects, collaborate with talented t
 ✨ Passionate Developer
 
 ✨ Continuous Learner
-
----
-
-# 🎓 Education
-
-## 🎓 Bachelor of Technology (B.Tech)
-
-**Electronics & Communication Engineering**
-
-🏫 Rajamahendri Institute of Engineering and Technology
-
-📍 Rajahmundry, Andhra Pradesh
-
-📅 Expected Graduation: **2027**
-
-## 🎓 Diploma
-
-**Electronics & Communication Engineering**
-
-🏫 Aditya Engineering college.
-
-📍 Surampalem, Andhra Pradesh
-
-📅 Academic Year: **2021-2024**
-
-
 ---
 
 # 💬 Fun Fact
