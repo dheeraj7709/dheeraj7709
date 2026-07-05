@@ -318,6 +318,17 @@ My objective is to contribute to impactful projects, collaborate with talented t
 
 📅 Expected Graduation: **2027**
 
+## 🎓 Diploma
+
+**Electronics & Communication Engineering**
+
+🏫 Aditya Engineering college.
+
+📍 Surampalem, Andhra Pradesh
+
+📅 Academic Year: **2021-2024**
+
+
 ---
 
 # 💬 Fun Fact
@@ -517,7 +528,7 @@ An IoT-based home automation system developed using ESP32 and Arduino to remotel
 
 **🏢 SkillDzire**
 
-**📅 2026 – Present**
+**📅 2026**
 
 ### Responsibilities
 
@@ -526,6 +537,22 @@ An IoT-based home automation system developed using ESP32 and Arduino to remotel
 - 🔹 Worked on embedded programming and hardware integration.
 - 🔹 Built automation systems for smart applications.
 - 🔹 Improved problem-solving skills through real-world projects.
+
+---
+## 🌐 Embedded Systems Intern
+
+**🏢 Datavalley pvt.ltd**
+
+**📅 2026 – Present**
+
+### Responsibilities
+
+- 🔹 Design, develop, and test embedded systems using microcontrollers such as Arduino, ESP32, and ARM-based boards
+- 🔹 Write and optimize embedded C / C++ code for real-time applications
+- 🔹 Worked on embedded programming and hardware integration.
+- 🔹 Built automation systems for smart applications.
+- 🔹 Improved problem-solving skills through real-world projects.
+- 🔹 Maintain documentation of circuit design, firmware logic, and testing results
 
 ---
 
